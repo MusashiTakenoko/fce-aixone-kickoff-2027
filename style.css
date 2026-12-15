@@ -113,6 +113,12 @@ dl div{display:grid;grid-template-columns:5.8em 1fr;align-items:baseline;border-
 dt{color:#c0c6e6;font-size:.9em;font-weight:700}
 dd{font-weight:700;line-height:1.65}
 dd strong{font-weight:900}
+.walk,.place{white-space:nowrap}
+.venue-map{display:inline-flex;gap:.35em;align-items:center;min-height:2.5rem;color:#c8dbff;font-size:.9375rem;text-decoration:underline;text-underline-offset:4px}
+.venue-map .ico{width:1.1em;height:1.1em}
+.venue-map:hover,.venue-map:focus-visible{color:white}
+@media(max-width:390px){.place{font-size:.875rem}.info dl div{grid-template-columns:4.25rem 1fr}}
+@media(max-width:359px){.info dl div{grid-template-columns:1fr;gap:.25rem}}
 .venue-note{font-size:.875rem;display:block;color:#d3d6e8;font-weight:500}
 #entry-note{font-size:.9375rem}
 .actions{margin-top:1.35rem;display:flex;flex-wrap:wrap;align-items:center;gap:1.1rem}
