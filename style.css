@@ -32,7 +32,7 @@ svg{display:block;flex-shrink:0}
 .mainnav a:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--g);transform-origin:left;transform:scaleX(0);transition:transform .3s}
 .mainnav a:hover:after,.mainnav a:focus-visible:after{transform:scaleX(1)}
 .maincta{min-height:3.15em;padding-inline:1.7em;font-size:clamp(.9375rem,1.15vw,1.125rem);background:linear-gradient(110deg,#8c329c,#285add)}
-.maincta .ico,.end-link .ico{transform:rotate(-14deg)}
+.maincta .ico,.entry .ico,.end-link .ico{transform:rotate(-14deg)}
 .menu,.smallnav{display:none}
 .hero{position:relative;max-width:2000px;margin:auto;overflow:clip;min-height:min(50.5vw,1010px);display:flex;justify-content:center;align-items:flex-start;flex-direction:column;padding:3.8% 0 4.5% var(--pad);isolation:isolate}
 .key,.when{position:relative;z-index:2}
@@ -123,7 +123,9 @@ dd strong{font-weight:900}
 #entry-note{font-size:.9375rem}
 .actions{margin-top:1.35rem;display:flex;flex-wrap:wrap;align-items:center;gap:1.1rem}
 .save,.end-link,.alt{background:white;color:var(--ink)}
-.actions .btn,.end-link{font-size:1.0625rem}
+.actions .btn{flex:1 0 auto;padding-inline:1.25em;font-size:1rem}
+.entry{background:linear-gradient(110deg,#8c329c,#285add)}
+.end-link{font-size:1.0625rem}
 .faq{grid-template-columns:31% 63%;gap:6%;align-items:start;padding:clamp(75px,8vw,135px) 0}
 details{border-bottom:1px solid #d6d8e5}
 summary{display:flex;align-items:center;list-style:none;font-weight:700;font-size:clamp(1rem,1.38vw,1.25rem);padding:1.3em 0;line-height:1.65}
