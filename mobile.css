@@ -57,7 +57,7 @@
  .wrap{width:87%}
  .two-col,.info-grid,.faq{display:flex;flex-direction:column;align-items:stretch;gap:2rem}
  .intro{padding:76px 6.5%}
- .intro h2{font-size:clamp(1.65rem,6.5vw,2.55rem)}
+ .intro h2{font-size:clamp(1.25rem,6.5vw,2.55rem)}
  .intro .story{max-width:29em;margin:1.7em auto 0;text-align:left}
  .intro .story br{display:none}
  .intro .story p{font-weight:500;margin-top:1.1em}
